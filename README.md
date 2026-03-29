@@ -32,8 +32,6 @@ npm install
 npm start
 ```
 
-## 📸 Screenshot
-
 ## 📸 Screenshots
 
 ### Login Page
